@@ -63,22 +63,22 @@ export const translations = {
       title: "What CBK Members Say",
       items: [
         {
-          name: "Shanavas",
+          name: "Savaid",
           role: "CBK Friends Member",
           quote: "Ramees always stands first to help anyone in need. He is the leader our group deserves.",
         },
         {
-          name: "Anshad",
+          name: "Irshad",
           role: "CBK Friends Member",
           quote: "From trips to emergencies, Ramees has always been there. My vote goes to Ramees.",
         },
         {
-          name: "Jaseel",
+          name: "Navas",
           role: "CBK Friends Member",
           quote: "His vision for equal rights and monthly rewards will change our community for good.",
         },
         {
-          name: "Sahad",
+          name: "Afsal",
           role: "CBK Friends Member",
           quote: "Active, honest and full of energy. Ramees is exactly what CBK Friends needs.",
         },
@@ -166,22 +166,22 @@ export const translations = {
       title: "CBK അംഗങ്ങൾ പറയുന്നത്",
       items: [
         {
-          name: "ഷാനവാസ്",
+          name: "സവൈദ്",
           role: "CBK Friends അംഗം",
           quote: "സഹായം വേണ്ടവർക്ക് മുന്നിൽ നിൽക്കുന്നത് എപ്പോഴും റമീസാണ്. നമ്മുടെ ഗ്രൂപ്പിന്റെ നേതാവ്.",
         },
         {
-          name: "അൻഷാദ്",
+          name: "ഇർഷാദ്",
           role: "CBK Friends അംഗം",
           quote: "യാത്രകൾ മുതൽ അടിയന്തരഘട്ടങ്ങൾ വരെ റമീസ് എപ്പോഴും കൂടെയുണ്ടായിരുന്നു. എന്റെ വോട്ട് റമീസിന്.",
         },
         {
-          name: "ജസീൽ",
+          name: "നവാസ്",
           role: "CBK Friends അംഗം",
           quote: "തുല്യ അവകാശവും മാസാന്ത സമ്മാനങ്ങളും - റമീസിന്റെ കാഴ്ചപ്പാട് നമ്മുടെ കൂട്ടായ്മയെ മാറ്റും.",
         },
         {
-          name: "സഹദ്",
+          name: "അഫ്സൽ",
           role: "CBK Friends അംഗം",
           quote: "സജീവൻ, സത്യസന്ധൻ, ഊർജ്ജസ്വലൻ. CBK Friendsന് വേണ്ടത് റമീസിനെയാണ്.",
         },
